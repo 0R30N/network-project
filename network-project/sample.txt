@@ -1,0 +1,2 @@
+This is a sample file for my network programming project.
+It is being transferred from the server to the client using TCP sockets.
